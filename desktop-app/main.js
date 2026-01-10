@@ -9,6 +9,7 @@ function createWindow() {
       contextIsolation: true,
     },
     title: 'Dify Desktop',
+    icon: require('path').join(__dirname, 'icon.png'),
   });
 
   win.loadURL('http://localhost');
